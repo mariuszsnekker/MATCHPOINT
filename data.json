@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:27:19.115239+00:00",
+  "updatedAt": "2026-12-15T01:32:18.402501+00:00",
   "source": "football-data.org + TheSportsDB",
   "matches": [
     {
@@ -3632,10 +3632,10 @@
       "utc": "2026-12-11T20:00:00Z",
       "home": "Bolton Wanderers FC",
       "away": "Wrexham AFC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -3656,10 +3656,10 @@
       "utc": "2026-12-12T12:30:00Z",
       "home": "Preston North End FC",
       "away": "Middlesbrough FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       }
     },
     {
@@ -3668,10 +3668,10 @@
       "utc": "2026-12-12T12:30:00Z",
       "home": "Queens Park Rangers FC",
       "away": "Watford FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       }
     },
     {
@@ -3680,10 +3680,10 @@
       "utc": "2026-12-12T12:30:00Z",
       "home": "Stoke City FC",
       "away": "West Bromwich Albion FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -3800,10 +3800,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "Charlton Athletic FC",
       "away": "Swansea City AFC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -3812,10 +3812,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "West Ham United FC",
       "away": "Bristol City FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -3824,10 +3824,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "Blackburn Rovers FC",
       "away": "Derby County FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -3836,10 +3836,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "Portsmouth FC",
       "away": "Birmingham City FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -3848,10 +3848,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "Sheffield United FC",
       "away": "Burnley FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     },
     {
@@ -3860,10 +3860,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "Wolverhampton Wanderers FC",
       "away": "Millwall FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -3872,10 +3872,10 @@
       "utc": "2026-12-12T15:00:00Z",
       "home": "Cardiff City FC",
       "away": "Southampton FC",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 1
       }
     },
     {
@@ -4208,10 +4208,10 @@
       "utc": "2026-12-13T14:00:00Z",
       "home": "FC Lorient",
       "away": "Lille OSC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -4232,10 +4232,10 @@
       "utc": "2026-12-13T14:30:00Z",
       "home": "1. FSV Mainz 05",
       "away": "SC Freiburg",
-      "status": "TIMED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       }
     },
     {
@@ -4292,10 +4292,10 @@
       "utc": "2026-12-13T16:15:00Z",
       "home": "Stade Rennais FC 1901",
       "away": "AS Monaco FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 2
       }
     },
     {
@@ -4316,10 +4316,10 @@
       "utc": "2026-12-13T16:30:00Z",
       "home": "TSG 1899 Hoffenheim",
       "away": "FC Bayern München",
-      "status": "TIMED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       }
     },
     {
@@ -4364,10 +4364,10 @@
       "utc": "2026-12-13T18:30:00Z",
       "home": "SV Werder Bremen",
       "away": "Bayer 04 Leverkusen",
-      "status": "TIMED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       }
     },
     {
@@ -4400,7 +4400,7 @@
       "utc": "2026-12-13T19:45:00Z",
       "home": "SSC Napoli",
       "away": "AC Milan",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "score": {
         "home": 1,
         "away": 1
@@ -4412,10 +4412,10 @@
       "utc": "2026-12-13T19:45:00Z",
       "home": "Olympique Lyonnais",
       "away": "Olympique de Marseille",
-      "status": "TIMED",
+      "status": "FINISHED",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     },
     {
@@ -4424,9 +4424,9 @@
       "utc": "2026-12-13T20:00:00Z",
       "home": "Real Madrid CF",
       "away": "CA Osasuna",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "score": {
-        "home": 2,
+        "home": 5,
         "away": 0
       }
     },
@@ -4436,10 +4436,10 @@
       "utc": "2026-12-13T20:30:00Z",
       "home": "FC Porto",
       "away": "CF Estrela da Amadora",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "score": {
-        "home": 1,
-        "away": 1
+        "home": 3,
+        "away": 2
       }
     },
     {
@@ -5257,6 +5257,78 @@
         "home": null,
         "away": null
       }
+    },
+    {
+      "id": "567383",
+      "league": "Primeira Liga",
+      "utc": "2026-12-21T18:45:00Z",
+      "home": "Rio Ave FC",
+      "away": "Sport Lisboa e Benfica",
+      "status": "TIMED",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "560701",
+      "league": "Premier League",
+      "utc": "2026-12-21T20:00:00Z",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "status": "TIMED",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "564788",
+      "league": "La Liga",
+      "utc": "2026-12-21T20:00:00Z",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "status": "TIMED",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "567387",
+      "league": "Primeira Liga",
+      "utc": "2026-12-21T20:45:00Z",
+      "home": "FC Famalicão",
+      "away": "FC Porto",
+      "status": "TIMED",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "567384",
+      "league": "Primeira Liga",
+      "utc": "2026-12-22T18:45:00Z",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "status": "TIMED",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "567385",
+      "league": "Primeira Liga",
+      "utc": "2026-12-22T20:45:00Z",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "status": "TIMED",
+      "score": {
+        "home": null,
+        "away": null
+      }
     }
   ],
   "errors": [
@@ -5264,244 +5336,6 @@
     "OBOS-ligaen: HTTP Error 403: Forbidden"
   ],
   "predictions": [
-    {
-      "matchId": "562006",
-      "home": "Bolton Wanderers FC",
-      "away": "Wrexham AFC",
-      "homeForm": {
-        "matches": 5,
-        "points": 15
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 11
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562003",
-      "home": "Preston North End FC",
-      "away": "Middlesbrough FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 3
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 8
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562004",
-      "home": "Queens Park Rangers FC",
-      "away": "Watford FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 1
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 3
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562005",
-      "home": "Stoke City FC",
-      "away": "West Bromwich Albion FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 6
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 11
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562001",
-      "home": "Charlton Athletic FC",
-      "away": "Swansea City AFC",
-      "homeForm": {
-        "matches": 5,
-        "points": 6
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 9
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562002",
-      "home": "West Ham United FC",
-      "away": "Bristol City FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 5
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 0
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562008",
-      "home": "Blackburn Rovers FC",
-      "away": "Derby County FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 5
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 9
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562009",
-      "home": "Portsmouth FC",
-      "away": "Birmingham City FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 6
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 2
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562010",
-      "home": "Sheffield United FC",
-      "away": "Burnley FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 5
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 7
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562011",
-      "home": "Wolverhampton Wanderers FC",
-      "away": "Millwall FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 13
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 8
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "562012",
-      "home": "Cardiff City FC",
-      "away": "Southampton FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 8
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 5
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "559601",
-      "home": "FC Lorient",
-      "away": "Lille OSC",
-      "homeForm": {
-        "matches": 5,
-        "points": 7
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 8
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "565889",
-      "home": "1. FSV Mainz 05",
-      "away": "SC Freiburg",
-      "homeForm": {
-        "matches": 5,
-        "points": 12
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 7
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "559600",
-      "home": "Stade Rennais FC 1901",
-      "away": "AS Monaco FC",
-      "homeForm": {
-        "matches": 5,
-        "points": 7
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 13
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "565891",
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Bayern München",
-      "homeForm": {
-        "matches": 5,
-        "points": 2
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 7
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "565885",
-      "home": "SV Werder Bremen",
-      "away": "Bayer 04 Leverkusen",
-      "homeForm": {
-        "matches": 5,
-        "points": 5
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 15
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
-    {
-      "matchId": "559594",
-      "home": "Olympique Lyonnais",
-      "away": "Olympique de Marseille",
-      "homeForm": {
-        "matches": 5,
-        "points": 9
-      },
-      "awayForm": {
-        "matches": 5,
-        "points": 12
-      },
-      "note": "Porównanie formy z ostatnich 5 meczów"
-    },
     {
       "matchId": "558497",
       "home": "Atalanta BC",
@@ -5606,11 +5440,11 @@
       "away": "SV Werder Bremen",
       "homeForm": {
         "matches": 5,
-        "points": 7
+        "points": 6
       },
       "awayForm": {
         "matches": 5,
-        "points": 5
+        "points": 2
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5634,11 +5468,11 @@
       "away": "Sheffield United FC",
       "homeForm": {
         "matches": 5,
-        "points": 8
+        "points": 5
       },
       "awayForm": {
         "matches": 5,
-        "points": 7
+        "points": 9
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5676,11 +5510,11 @@
       "away": "Charlton Athletic FC",
       "homeForm": {
         "matches": 5,
-        "points": 9
+        "points": 7
       },
       "awayForm": {
         "matches": 5,
-        "points": 7
+        "points": 5
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5690,11 +5524,11 @@
       "away": "West Ham United FC",
       "homeForm": {
         "matches": 5,
-        "points": 5
+        "points": 8
       },
       "awayForm": {
         "matches": 5,
-        "points": 5
+        "points": 7
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5704,11 +5538,11 @@
       "away": "Preston North End FC",
       "homeForm": {
         "matches": 5,
-        "points": 7
+        "points": 5
       },
       "awayForm": {
         "matches": 5,
-        "points": 2
+        "points": 1
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5750,7 +5584,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 3
+        "points": 6
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5844,11 +5678,11 @@
       "away": "Coventry City FC",
       "homeForm": {
         "matches": 5,
-        "points": 2
+        "points": 1
       },
       "awayForm": {
         "matches": 5,
-        "points": 6
+        "points": 3
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5858,7 +5692,7 @@
       "away": "Portsmouth FC",
       "homeForm": {
         "matches": 5,
-        "points": 11
+        "points": 13
       },
       "awayForm": {
         "matches": 5,
@@ -5876,7 +5710,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 13
+        "points": 11
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5886,7 +5720,7 @@
       "away": "Stoke City FC",
       "homeForm": {
         "matches": 5,
-        "points": 4
+        "points": 3
       },
       "awayForm": {
         "matches": 5,
@@ -5900,11 +5734,11 @@
       "away": "Lincoln City FC",
       "homeForm": {
         "matches": 5,
-        "points": 11
+        "points": 13
       },
       "awayForm": {
         "matches": 5,
-        "points": 7
+        "points": 8
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5914,11 +5748,11 @@
       "away": "Queens Park Rangers FC",
       "homeForm": {
         "matches": 5,
-        "points": 8
+        "points": 7
       },
       "awayForm": {
         "matches": 5,
-        "points": 3
+        "points": 6
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5960,7 +5794,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 2
+        "points": 1
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5970,7 +5804,7 @@
       "away": "Como 1907",
       "homeForm": {
         "matches": 5,
-        "points": 15
+        "points": 13
       },
       "awayForm": {
         "matches": 5,
@@ -5998,7 +5832,7 @@
       "away": "Villarreal CF",
       "homeForm": {
         "matches": 5,
-        "points": 11
+        "points": 8
       },
       "awayForm": {
         "matches": 5,
@@ -6040,11 +5874,11 @@
       "away": "Gil Vicente FC",
       "homeForm": {
         "matches": 5,
-        "points": 12
+        "points": 9
       },
       "awayForm": {
         "matches": 5,
-        "points": 6
+        "points": 3
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6072,7 +5906,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 3
+        "points": 6
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6100,7 +5934,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 4
+        "points": 3
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6110,11 +5944,11 @@
       "away": "ADO Den Haag",
       "homeForm": {
         "matches": 5,
-        "points": 9
+        "points": 12
       },
       "awayForm": {
         "matches": 5,
-        "points": 1
+        "points": 2
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6152,11 +5986,11 @@
       "away": "FC Groningen",
       "homeForm": {
         "matches": 5,
-        "points": 2
+        "points": 1
       },
       "awayForm": {
         "matches": 5,
-        "points": 7
+        "points": 9
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6180,7 +6014,7 @@
       "away": "Ipswich Town FC",
       "homeForm": {
         "matches": 5,
-        "points": 7
+        "points": 9
       },
       "awayForm": {
         "matches": 5,
@@ -6208,11 +6042,11 @@
       "away": "Crystal Palace FC",
       "homeForm": {
         "matches": 5,
-        "points": 7
+        "points": 8
       },
       "awayForm": {
         "matches": 5,
-        "points": 5
+        "points": 8
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6222,7 +6056,7 @@
       "away": "Cagliari Calcio",
       "homeForm": {
         "matches": 5,
-        "points": 3
+        "points": 4
       },
       "awayForm": {
         "matches": 5,
@@ -6268,7 +6102,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 3
+        "points": 4
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6282,7 +6116,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 1
+        "points": 2
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6296,7 +6130,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 11
+        "points": 13
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6306,11 +6140,11 @@
       "away": "Manchester United FC",
       "homeForm": {
         "matches": 5,
-        "points": 5
+        "points": 7
       },
       "awayForm": {
         "matches": 5,
-        "points": 8
+        "points": 5
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6324,7 +6158,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 2
+        "points": 5
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6338,7 +6172,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 6
+        "points": 3
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6348,7 +6182,7 @@
       "away": "Levante UD",
       "homeForm": {
         "matches": 5,
-        "points": 2
+        "points": 1
       },
       "awayForm": {
         "matches": 5,
@@ -6408,7 +6242,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 4
+        "points": 3
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6432,7 +6266,7 @@
       "away": "Real Madrid CF",
       "homeForm": {
         "matches": 5,
-        "points": 7
+        "points": 8
       },
       "awayForm": {
         "matches": 5,
@@ -6450,7 +6284,91 @@
       },
       "awayForm": {
         "matches": 5,
+        "points": 9
+      },
+      "note": "Porównanie formy z ostatnich 5 meczów"
+    },
+    {
+      "matchId": "567383",
+      "home": "Rio Ave FC",
+      "away": "Sport Lisboa e Benfica",
+      "homeForm": {
+        "matches": 5,
+        "points": 9
+      },
+      "awayForm": {
+        "matches": 5,
+        "points": 15
+      },
+      "note": "Porównanie formy z ostatnich 5 meczów"
+    },
+    {
+      "matchId": "560701",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "homeForm": {
+        "matches": 5,
+        "points": 11
+      },
+      "awayForm": {
+        "matches": 5,
+        "points": 9
+      },
+      "note": "Porównanie formy z ostatnich 5 meczów"
+    },
+    {
+      "matchId": "564788",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "homeForm": {
+        "matches": 5,
+        "points": 9
+      },
+      "awayForm": {
+        "matches": 5,
         "points": 7
+      },
+      "note": "Porównanie formy z ostatnich 5 meczów"
+    },
+    {
+      "matchId": "567387",
+      "home": "FC Famalicão",
+      "away": "FC Porto",
+      "homeForm": {
+        "matches": 5,
+        "points": 8
+      },
+      "awayForm": {
+        "matches": 5,
+        "points": 11
+      },
+      "note": "Porównanie formy z ostatnich 5 meczów"
+    },
+    {
+      "matchId": "567384",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "homeForm": {
+        "matches": 5,
+        "points": 11
+      },
+      "awayForm": {
+        "matches": 5,
+        "points": 2
+      },
+      "note": "Porównanie formy z ostatnich 5 meczów"
+    },
+    {
+      "matchId": "567385",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "homeForm": {
+        "matches": 5,
+        "points": 11
+      },
+      "awayForm": {
+        "matches": 5,
+        "points": 8
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     }
@@ -21345,6 +21263,306 @@
       "status": "FINISHED",
       "score": {
         "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": "558491",
+      "league": "Serie A",
+      "utc": "2026-12-11T19:45:00Z",
+      "home": "Udinese Calcio",
+      "away": "Frosinone Calcio",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
+    },
+    {
+      "id": "558804",
+      "league": "Eredivisie",
+      "utc": "2026-12-12T15:30:00Z",
+      "home": "FC Utrecht",
+      "away": "Fortuna Sittard",
+      "status": "FINISHED",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "id": "558809",
+      "league": "Eredivisie",
+      "utc": "2026-12-12T17:45:00Z",
+      "home": "SC Heerenveen",
+      "away": "Go Ahead Eagles",
+      "status": "FINISHED",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": "558802",
+      "league": "Eredivisie",
+      "utc": "2026-12-12T20:00:00Z",
+      "home": "PEC Zwolle",
+      "away": "SBV Excelsior",
+      "status": "FINISHED",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
+    },
+    {
+      "id": "567376",
+      "league": "Primeira Liga",
+      "utc": "2026-12-12T20:30:00Z",
+      "home": "Gil Vicente FC",
+      "away": "Sporting Clube de Portugal",
+      "status": "FINISHED",
+      "score": {
+        "home": 0,
+        "away": 4
+      }
+    },
+    {
+      "id": "558805",
+      "league": "Eredivisie",
+      "utc": "2026-12-13T11:15:00Z",
+      "home": "PSV",
+      "away": "Telstar 1963",
+      "status": "FINISHED",
+      "score": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "id": "558498",
+      "league": "Serie A",
+      "utc": "2026-12-13T11:30:00Z",
+      "home": "SS Lazio",
+      "away": "AS Roma",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": "564787",
+      "league": "La Liga",
+      "utc": "2026-12-13T13:00:00Z",
+      "home": "Club Atlético de Madrid",
+      "away": "Valencia CF",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": "558803",
+      "league": "Eredivisie",
+      "utc": "2026-12-13T13:30:00Z",
+      "home": "FC Groningen",
+      "away": "Feyenoord Rotterdam",
+      "status": "FINISHED",
+      "score": {
+        "home": 6,
+        "away": 5
+      }
+    },
+    {
+      "id": "558806",
+      "league": "Eredivisie",
+      "utc": "2026-12-13T13:30:00Z",
+      "home": "Willem II Tilburg",
+      "away": "ADO Den Haag",
+      "status": "FINISHED",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "560682",
+      "league": "Premier League",
+      "utc": "2026-12-13T14:00:00Z",
+      "home": "Sunderland AFC",
+      "away": "Nottingham Forest FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": "560685",
+      "league": "Premier League",
+      "utc": "2026-12-13T14:00:00Z",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Everton FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": "560688",
+      "league": "Premier League",
+      "utc": "2026-12-13T14:00:00Z",
+      "home": "Arsenal FC",
+      "away": "AFC Bournemouth",
+      "status": "FINISHED",
+      "score": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "id": "558495",
+      "league": "Serie A",
+      "utc": "2026-12-13T14:00:00Z",
+      "home": "FC Internazionale Milano",
+      "away": "Torino FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 3,
+        "away": 3
+      }
+    },
+    {
+      "id": "562007",
+      "league": "Championship",
+      "utc": "2026-12-13T14:00:00Z",
+      "home": "Lincoln City FC",
+      "away": "Norwich City FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": "564781",
+      "league": "La Liga",
+      "utc": "2026-12-13T15:15:00Z",
+      "home": "RC Deportivo La Coruña",
+      "away": "Athletic Club",
+      "status": "FINISHED",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": "567377",
+      "league": "Primeira Liga",
+      "utc": "2026-12-13T15:30:00Z",
+      "home": "Casa Pia AC",
+      "away": "CD Nacional",
+      "status": "FINISHED",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": "567379",
+      "league": "Primeira Liga",
+      "utc": "2026-12-13T15:30:00Z",
+      "home": "Moreirense FC",
+      "away": "FC Famalicão",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": "558807",
+      "league": "Eredivisie",
+      "utc": "2026-12-13T15:45:00Z",
+      "home": "AZ",
+      "away": "NEC",
+      "status": "FINISHED",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": "560687",
+      "league": "Premier League",
+      "utc": "2026-12-13T16:30:00Z",
+      "home": "Coventry City FC",
+      "away": "Aston Villa FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 0,
+        "away": 6
+      }
+    },
+    {
+      "id": "558493",
+      "league": "Serie A",
+      "utc": "2026-12-13T17:00:00Z",
+      "home": "Parma Calcio 1913",
+      "away": "ACF Fiorentina",
+      "status": "FINISHED",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "id": "564786",
+      "league": "La Liga",
+      "utc": "2026-12-13T17:30:00Z",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Getafe CF",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": "567378",
+      "league": "Primeira Liga",
+      "utc": "2026-12-13T18:00:00Z",
+      "home": "Vitória SC",
+      "away": "FC Alverca",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": "560683",
+      "league": "Premier League",
+      "utc": "2026-12-13T19:00:00Z",
+      "home": "Crystal Palace FC",
+      "away": "Manchester United FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": "558801",
+      "league": "Eredivisie",
+      "utc": "2026-12-13T19:00:00Z",
+      "home": "AFC Ajax",
+      "away": "SC Cambuur-Leeuwarden",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
         "away": 1
       }
     }
