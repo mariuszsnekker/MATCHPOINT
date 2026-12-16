@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:16:23.382615+00:00",
+  "updatedAt": "2026-12-16T17:10:24.429849+00:00",
   "source": "football-data.org + TheSportsDB",
   "matches": [
     {
@@ -5598,7 +5598,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 11
+        "points": 13
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5752,7 +5752,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 4
+        "points": 3
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6004,7 +6004,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 9
+        "points": 12
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -6028,7 +6028,7 @@
       "away": "Club Atlético de Madrid",
       "homeForm": {
         "matches": 5,
-        "points": 1
+        "points": 2
       },
       "awayForm": {
         "matches": 5,
@@ -6280,7 +6280,7 @@
       "away": "Académico de Viseu FC",
       "homeForm": {
         "matches": 5,
-        "points": 8
+        "points": 7
       },
       "awayForm": {
         "matches": 5,
@@ -21598,6 +21598,66 @@
       "utc": "2026-12-13T20:30:00Z",
       "home": "FC Porto",
       "away": "CF Estrela da Amadora",
+      "status": "FINISHED",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
+    },
+    {
+      "id": "558497",
+      "league": "Serie A",
+      "utc": "2026-12-14T17:30:00Z",
+      "home": "Atalanta BC",
+      "away": "Genoa CFC",
+      "status": "FINISHED",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": "558496",
+      "league": "Serie A",
+      "utc": "2026-12-14T19:45:00Z",
+      "home": "Juventus FC",
+      "away": "AC Monza",
+      "status": "FINISHED",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "id": "560684",
+      "league": "Premier League",
+      "utc": "2026-12-14T20:00:00Z",
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": "564778",
+      "league": "La Liga",
+      "utc": "2026-12-14T20:00:00Z",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "RC Celta de Vigo",
+      "status": "FINISHED",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": "567381",
+      "league": "Primeira Liga",
+      "utc": "2026-12-14T20:15:00Z",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Braga",
       "status": "FINISHED",
       "score": {
         "home": 3,
