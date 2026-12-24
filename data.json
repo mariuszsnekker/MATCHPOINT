@@ -1,43 +1,7 @@
 {
-  "updatedAt": "2026-12-23T13:42:53.870405+00:00",
+  "updatedAt": "2026-12-24T13:47:38.707495+00:00",
   "source": "football-data.org + TheSportsDB",
   "matches": [
-    {
-      "id": "558519",
-      "league": "Serie A",
-      "utc": "2026-11-23T19:45:00Z",
-      "home": "AC Monza",
-      "away": "ACF Fiorentina",
-      "status": "FINISHED",
-      "score": {
-        "home": 3,
-        "away": 0
-      }
-    },
-    {
-      "id": "560649",
-      "league": "Premier League",
-      "utc": "2026-11-23T20:00:00Z",
-      "home": "Brentford FC",
-      "away": "Everton FC",
-      "status": "FINISHED",
-      "score": {
-        "home": 4,
-        "away": 0
-      }
-    },
-    {
-      "id": "564757",
-      "league": "La Liga",
-      "utc": "2026-11-23T20:00:00Z",
-      "home": "Levante UD",
-      "away": "Elche CF",
-      "status": "FINISHED",
-      "score": {
-        "home": 1,
-        "away": 1
-      }
-    },
     {
       "id": "575395",
       "league": "Liga Mistrzów",
@@ -5742,7 +5706,7 @@
       },
       "awayForm": {
         "matches": 5,
-        "points": 11
+        "points": 13
       },
       "note": "Porównanie formy z ostatnich 5 meczów"
     },
@@ -5850,7 +5814,7 @@
       "away": "FC Alverca",
       "homeForm": {
         "matches": 5,
-        "points": 8
+        "points": 7
       },
       "awayForm": {
         "matches": 5,
@@ -22022,6 +21986,30 @@
       "score": {
         "home": 3,
         "away": 4
+      }
+    },
+    {
+      "id": "567384",
+      "league": "Primeira Liga",
+      "utc": "2026-12-22T18:45:00Z",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "status": "FINISHED",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
+    },
+    {
+      "id": "567385",
+      "league": "Primeira Liga",
+      "utc": "2026-12-22T20:45:00Z",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "status": "FINISHED",
+      "score": {
+        "home": 3,
+        "away": 1
       }
     }
   ]
